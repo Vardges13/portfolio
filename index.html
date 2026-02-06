@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vardges Academy — Проекты</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a3e 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .subtitle {
+            color: #8892b0;
+            font-size: 1.2rem;
+        }
+        
+        .links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+        
+        .links a {
+            color: #64ffda;
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 1px solid #64ffda;
+            border-radius: 20px;
+            transition: all 0.3s;
+        }
+        
+        .links a:hover {
+            background: #64ffda;
+            color: #0f0f23;
+        }
+        
+        .section-title {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            color: #ccd6f6;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+        
+        .project {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .project:hover {
+            transform: translateY(-5px);
+            border-color: #64ffda;
+            box-shadow: 0 20px 40px rgba(100, 255, 218, 0.1);
+        }
+        
+        .project-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        
+        .project-title {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #ccd6f6;
+        }
+        
+        .project-desc {
+            color: #8892b0;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 15px;
+        }
+        
+        .tag {
+            background: rgba(100, 255, 218, 0.1);
+            color: #64ffda;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+        }
+        
+        footer {
+            text-align: center;
+            color: #8892b0;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        footer a {
+            color: #64ffda;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 600px) {
+            .projects { grid-template-columns: 1fr; }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="avatar">🕶️</div>
+            <h1>Vardges Academy</h1>
+            <p class="subtitle">Онлайн-продукты × ИИ × Практика</p>
+            <div class="links">
+                <a href="https://t.me/vardges13" target="_blank">📢 Telegram</a>
+                <a href="https://instagram.com/vardges13" target="_blank">📸 Instagram</a>
+                <a href="https://github.com/Vardges13" target="_blank">💻 GitHub</a>
+            </div>
+        </header>
+        
+        <h2 class="section-title">🚀 Продукты</h2>
+        <div class="projects">
+            <a href="https://vardges13.github.io/course-landing/" class="project" target="_blank">
+                <div class="project-icon">🎓</div>
+                <div class="project-title">Курс «50 GPT-агентов»</div>
+                <div class="project-desc">Обучение предпринимателей использованию ИИ-агентов в бизнесе. 7 модулей, 28 уроков, 50 готовых агентов.</div>
+                <div class="project-tags">
+                    <span class="tag">Онлайн-курс</span>
+                    <span class="tag">ИИ</span>
+                    <span class="tag">Бизнес</span>
+                </div>
+            </a>
+            
+            <a href="https://vardges13.github.io/bond-kanban/" class="project" target="_blank">
+                <div class="project-icon">📋</div>
+                <div class="project-title">Bond Kanban</div>
+                <div class="project-desc">Telegram Mini App для управления задачами в стиле Trello. Колонки, drag & drop, синхронизация.</div>
+                <div class="project-tags">
+                    <span class="tag">Telegram</span>
+                    <span class="tag">Productivity</span>
+                </div>
+            </a>
+            
+            <a href="https://vardges13.github.io/api-dashboard/" class="project" target="_blank">
+                <div class="project-icon">📊</div>
+                <div class="project-title">API Dashboard</div>
+                <div class="project-desc">Мониторинг расходов на AI-сервисы: Anthropic, Gemini, Ollama. Графики и аналитика.</div>
+                <div class="project-tags">
+                    <span class="tag">Dashboard</span>
+                    <span class="tag">Analytics</span>
+                </div>
+            </a>
+        </div>
+        
+        <h2 class="section-title">🏭 Эверест-Тех</h2>
+        <div class="projects">
+            <a href="https://vardges13.github.io/everest-calculator/" class="project" target="_blank">
+                <div class="project-icon">🧮</div>
+                <div class="project-title">Калькулятор фасадных кассет</div>
+                <div class="project-desc">Расчёт стоимости и развёртки фасадных кассет. Параметры материала, гибов, перфорации.</div>
+                <div class="project-tags">
+                    <span class="tag">Калькулятор</span>
+                    <span class="tag">B2B</span>
+                </div>
+            </a>
+            
+            <a href="https://vardges13.github.io/profile-calculator/" class="project" target="_blank">
+                <div class="project-icon">📐</div>
+                <div class="project-title">Калькулятор профилированной панели</div>
+                <div class="project-desc">Расчёт профилированных панелей для производства.</div>
+                <div class="project-tags">
+                    <span class="tag">Калькулятор</span>
+                    <span class="tag">Производство</span>
+                </div>
+            </a>
+            
+            <a href="https://vardges13.github.io/packaging-calculator/" class="project" target="_blank">
+                <div class="project-icon">📦</div>
+                <div class="project-title">Калькулятор упаковки</div>
+                <div class="project-desc">Расчёт себестоимости жёсткой упаковки и обрешётки.</div>
+                <div class="project-tags">
+                    <span class="tag">Калькулятор</span>
+                    <span class="tag">Логистика</span>
+                </div>
+            </a>
+            
+            <a href="https://vardges13.github.io/everest-fencing/" class="project" target="_blank">
+                <div class="project-icon">🚧</div>
+                <div class="project-title">Сигнальные ограждения</div>
+                <div class="project-desc">Презентация продуктовой линейки ограждений: Россети тип 2, КГХ.</div>
+                <div class="project-tags">
+                    <span class="tag">Презентация</span>
+                    <span class="tag">Продукт</span>
+                </div>
+            </a>
+        </div>
+        
+        <h2 class="section-title">✈️ Туризм</h2>
+        <div class="projects">
+            <a href="https://t.me/onlinetur24" class="project" target="_blank">
+                <div class="project-icon">🌍</div>
+                <div class="project-title">OnlineTur24</div>
+                <div class="project-desc">Telegram-канал туристической компании. Горящие туры, лайфхаки, вдохновение.</div>
+                <div class="project-tags">
+                    <span class="tag">Telegram</span>
+                    <span class="tag">Контент</span>
+                </div>
+            </a>
+        </div>
+        
+        <footer>
+            <p>Сделано с 🕶️ Бондом — ИИ-ассистентом</p>
+            <p style="margin-top: 10px;">
+                <a href="https://github.com/Vardges13">GitHub</a> • 
+                <a href="https://t.me/vardges">Telegram</a>
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
